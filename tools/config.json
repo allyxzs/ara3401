@@ -1,0 +1,33 @@
+{
+ "n": 3401,
+ "name": "Tomatoes Watering Calculator",
+ "function": "estimates watering for tomato plants: litres per week, per plant and across the season",
+ "palette": "#f87171",
+ "layout": "pilltop",
+ "port": 34010,
+ "defaults": [
+  12.0,
+  2.5,
+  8.0,
+  10.0
+ ],
+ "result": [
+  216.0,
+  27.0,
+  18.0,
+  3.86
+ ],
+ "inputs": [
+  "Plants / pots",
+  "Litres per plant per week",
+  "Weeks",
+  "Rain offset (%)"
+ ],
+ "outputs": [
+  "Total litres",
+  "Litres per week",
+  "Litres per plant (season)",
+  "Average litres per day"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"70\" r=\"36\" fill=\"#f87171\"/><path d=\"M60 36 #f8717150 24 36 22 28 28 #f8717140 34 48 40 60 44 #f8717172 40 80 34 92 28 #f8717184 22 70 24 60 36Z\" fill=\"#4ade80\"/></svg>"
+}
